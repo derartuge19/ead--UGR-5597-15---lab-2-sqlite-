@@ -2012,11 +2012,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\hp\\OneDrive\\Desktop\\pizza-store\\PizzaStore\\PizzaStore.csproj",
+      "projectUniqueName": "C:\\Users\\hp\\OneDrive\\Desktop\\pizza-store\\PizzaStore-sqlite\\PizzaStore.csproj",
       "projectName": "PizzaStore",
-      "projectPath": "C:\\Users\\hp\\OneDrive\\Desktop\\pizza-store\\PizzaStore\\PizzaStore.csproj",
+      "projectPath": "C:\\Users\\hp\\OneDrive\\Desktop\\pizza-store\\PizzaStore-sqlite\\PizzaStore.csproj",
       "packagesPath": "C:\\Users\\hp\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\hp\\OneDrive\\Desktop\\pizza-store\\PizzaStore\\obj\\",
+      "outputPath": "C:\\Users\\hp\\OneDrive\\Desktop\\pizza-store\\PizzaStore-sqlite\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\hp\\AppData\\Roaming\\NuGet\\NuGet.Config"
